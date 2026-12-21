@@ -12,5 +12,5 @@ This repository contains the **Inventory Management System (IMS)** project devel
 
 " Project Links
 - "Figma Mockups:" [(https://www.figma.com/proto/JVmm5l5k9swcadAxP5mqL1/InventryStock?node-id=0-1&t=rLqrAP7plPRHlBKL-1)]
-- "Jira Board:" [Add link here]
+- "Jira Board:" [https://muhammadumershahzad.slack.com/archives/C0CTHHCEAPR/p1797795125596269]
 - "Slack Workspace:"[https://app.slack.com/t/muhammadumershahzad/join/LHcvvp7qQ96]
