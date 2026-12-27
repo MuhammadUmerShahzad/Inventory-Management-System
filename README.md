@@ -11,6 +11,6 @@ This repository contains the **Inventory Management System (IMS)** project devel
 - "SRS Document:" `Final Fyp of SRE (2).docx`
 
 " Project Links
-- "Figma Mockups:" [(https://www.figma.com/proto/JVmm5l5k9swcadAxP5mqL1/InventryStock?node-id=0-1&t=rLqrAP7plPRHlBKL-1)]
+- "Figma Mockups:" [(https://www.figma.com/design/eTYKrShf1KZ55ZngcvnKQ3/Inventory-Stock-Management-system--Copy---Copy---Copy---Copy---Copy-?node-id=0-1&p=f&t=y47wgk1LGPgo3eyD-0)]
 - "Jira Board:" [https://shahidiqbal065079.atlassian.net/jira/software/projects/KAN/boards/2]
 - "Slack Workspace:"[https://app.slack.com/t/muhammadumershahzad/join/LHcvvp7qQ96]
